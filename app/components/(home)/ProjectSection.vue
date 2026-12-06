@@ -8,14 +8,14 @@ const projects = ref<BlogPostProps[]>([
         description:
             "Tria generates your passwords on the fly from a single secret you keep in your head.",
         image: "https://socialify.git.ci/shahryar-pirooz/Tria/image?custom_language=Vue&font=Raleway&forks=1&issues=1&language=1&name=1&owner=1&pattern=Solid&pulls=1&stargazers=1&theme=Dark",
-        to: "https://github.com/Shahryar-Pirooz/Tria",
+        to: "https://shahryar-pirooz.github.io/Tria/",
     },
     {
         title: "RSS Reader",
         description:
             "A compact RSS/Atom reader built with Next.js, React, TypeScript, and Zustand.",
         image: "https://socialify.git.ci/Shahryar-Pirooz/rss-reader/image?custom_language=React&font=Raleway&forks=1&issues=1&language=1&name=1&owner=1&pattern=Solid&pulls=1&stargazers=1&theme=Dark",
-        to: "https://github.com/Shahryar-Pirooz/rss-reader",
+        to: "https://rss-reader-eight-sepia.vercel.app/",
     },
     {
         title: "Socially",

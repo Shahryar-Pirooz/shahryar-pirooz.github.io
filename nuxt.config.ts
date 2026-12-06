@@ -13,7 +13,7 @@ export default defineNuxtConfig({
   motionV: {
     directives: true,
   },
-  app: {
-    baseURL: "/",
-  },
+  app:{
+    baseURL: '/',
+  }
 });
