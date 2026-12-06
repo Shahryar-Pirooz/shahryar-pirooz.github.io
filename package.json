@@ -14,6 +14,7 @@
     "@nuxt/eslint": "1.17.0",
     "@nuxt/image": "2.2.1",
     "@nuxt/ui": "4.12.0",
+    "@nuxtjs/seo": "^6.1.0",
     "@tiptap/core": "^3",
     "@tiptap/extension-bubble-menu": "^3",
     "@tiptap/extension-code": "^3",
