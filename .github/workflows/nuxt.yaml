@@ -19,8 +19,8 @@ jobs:
       - run: bun install
       # Drop the env var below if your GitHub Pages is configured for a custom domain
       - run: bunx nuxt build --preset github_pages
-        env:
-          NUXT_APP_BASE_URL: /${{ github.event.repository.name }}/
+       # env:
+          # NUXT_APP_BASE_URL: /${{ github.event.repository.name }}/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
