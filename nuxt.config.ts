@@ -13,4 +13,7 @@ export default defineNuxtConfig({
   motionV: {
     directives: true,
   },
+  app: {
+    baseURL: "https://shahryar-pirooz.github.io/",
+  },
 });
