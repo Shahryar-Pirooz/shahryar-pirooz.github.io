@@ -14,6 +14,6 @@ export default defineNuxtConfig({
     directives: true,
   },
   app: {
-    baseURL: "https://shahryar-pirooz.github.io/",
+    baseURL: "/",
   },
 });
