@@ -22,6 +22,7 @@ useSeoMeta({
 </script>
 
 <template>
+    <ContentDoc />
     <UContainer>
         <main class="article-page">
             <!-- Article Header -->

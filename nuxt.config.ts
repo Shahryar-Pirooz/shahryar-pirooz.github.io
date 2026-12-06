@@ -5,6 +5,7 @@ export default defineNuxtConfig({
     "@nuxt/eslint",
     "@nuxt/ui",
     "@nuxt/image",
+    "@nuxtjs/seo",
     "motion-v/nuxt",
   ],
   compatibilityDate: "2025-07-15",
@@ -13,7 +14,13 @@ export default defineNuxtConfig({
   motionV: {
     directives: true,
   },
-  app:{
-    baseURL: '/',
-  }
+  app: {
+    baseURL: "/",
+  },
+  site: {
+    url: "https://shahryar-pirooz.github.io",
+    name: "Shahryar Pirooz — Personal Website & Blog",
+    description:
+      "Personal website and blog of Shahryar Pirooz, covering software engineering, frontend development, backend development, and technology.",
+  },
 });
