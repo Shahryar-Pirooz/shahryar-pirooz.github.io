@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS _content_info (id TEXT PRIMARY KEY, "ready" BOOLEAN, "structureVersion" VARCHAR, "version" VARCHAR, "__hash__" TEXT UNIQUE); -- structure
+INSERT INTO _content_info VALUES ('checksum_blog', false, 'figxY55SBYXXjHjhNgoEuc3U6ldfCZEVL4LZ6GXkyCs', 'v3.5.0--figxY55SBYXXjHjhNgoEuc3U6ldfCZEVL4LZ6GXkyCs', 'LQ4znXCKyAPVIkimwMklGOZ7_LVNKLe4RwpHaMcxhWI'); -- meta
+DROP TABLE IF EXISTS _content_blog; -- structure
+CREATE TABLE IF NOT EXISTS _content_blog (id TEXT PRIMARY KEY, "title" VARCHAR, "author" VARCHAR DEFAULT 'Ess', "body" TEXT, "cover" VARCHAR NULL, "date" DATE, "description" VARCHAR, "extension" VARCHAR, "meta" TEXT, "navigation" TEXT DEFAULT true, "path" VARCHAR, "seo" TEXT DEFAULT '{}', "stem" VARCHAR, "tags" TEXT DEFAULT '[]', "updatedAt" DATE NULL, "__hash__" TEXT UNIQUE); -- structure
+UPDATE _content_info SET ready = true WHERE id = 'checksum_blog'; -- meta

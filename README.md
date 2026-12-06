@@ -1,24 +1,75 @@
-# Shahryar Pirooz — Personal Website
+# Nuxt Minimal Starter
 
-Modern personal portfolio built with Next.js, React, TypeScript and Tailwind CSS.
+Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 
-## Run locally
+## Setup
+
+Make sure to install dependencies:
 
 ```bash
+# npm
+npm install
+
+# pnpm
 pnpm install
-pnpm dev
+
+# yarn
+yarn install
+
+# bun
+bun install
 ```
 
-Open http://localhost:3000.
+## Development Server
 
-## Build
+Start the development server on `http://localhost:3000`:
 
 ```bash
-pnpm build
-pnpm start
+# npm
+npm run dev
+
+# pnpm
+pnpm dev
+
+# yarn
+yarn dev
+
+# bun
+bun run dev
 ```
 
-## Design
+## Production
 
-Dark-first interface using a blue → green gradient system, glass surfaces,
-responsive layouts, subtle motion, and high-contrast typography.
+Build the application for production:
+
+```bash
+# npm
+npm run build
+
+# pnpm
+pnpm build
+
+# yarn
+yarn build
+
+# bun
+bun run build
+```
+
+Locally preview production build:
+
+```bash
+# npm
+npm run preview
+
+# pnpm
+pnpm preview
+
+# yarn
+yarn preview
+
+# bun
+bun run preview
+```
+
+Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.

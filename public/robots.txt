@@ -1,4 +1,2 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://shahryar-pirooz.github.io/sitemap.xml
+User-Agent: *
+Disallow:

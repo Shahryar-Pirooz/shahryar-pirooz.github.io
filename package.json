@@ -1,27 +1,47 @@
 {
-  "name": "shahryar-pirooz",
-  "version": "1.0.0",
+  "name": "blog",
+  "type": "module",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "next": "16.3.0",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "react-icons": "^5.5.0"
+    "@nuxt/content": "3.16.2",
+    "@nuxt/eslint": "1.17.0",
+    "@nuxt/image": "2.2.1",
+    "@nuxt/ui": "4.12.0",
+    "@tiptap/core": "^3",
+    "@tiptap/extension-bubble-menu": "^3",
+    "@tiptap/extension-code": "^3",
+    "@tiptap/extension-collaboration": "^3",
+    "@tiptap/extension-drag-handle": "^3",
+    "@tiptap/extension-drag-handle-vue-3": "^3",
+    "@tiptap/extension-floating-menu": "^3",
+    "@tiptap/extension-horizontal-rule": "^3",
+    "@tiptap/extension-image": "^3",
+    "@tiptap/extension-mention": "^3",
+    "@tiptap/extension-node-range": "^3",
+    "@tiptap/extension-placeholder": "^3",
+    "@tiptap/markdown": "^3",
+    "@tiptap/pm": "^3",
+    "@tiptap/starter-kit": "^3",
+    "@tiptap/suggestion": "^3",
+    "@tiptap/vue-3": "^3",
+    "better-sqlite3": "^13.1.1",
+    "eslint": "^10.14.0",
+    "motion-v": "^2.13.0",
+    "nuxt": "^4.6.4",
+    "tailwindcss": "^4",
+    "typescript": "^7.0.2",
+    "vue": "^3.5.45",
+    "vue-router": "^5.4.0"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.1.11",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.3.0",
-    "tailwindcss": "^4.1.11",
-    "typescript": "^5"
+    "@iconify-json/iconoir": "^1.2.12",
+    "zod": "^4.6.7"
   }
 }
